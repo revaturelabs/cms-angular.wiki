@@ -8,8 +8,7 @@ Whole REGEX
 Example URL
 >    http://www.test.com/dir/filename.jpg?var1=foo&var2=&var3=this2#foo
 
-
--------------------------------------------------
+***
 
 Parts that Make Up the REGEX
 
@@ -17,27 +16,24 @@ Parts that Make Up the REGEX
 http://   OR   ftp://
 >    ((http[s]?|ftp):\/\/)
 
-
-
+***
 
 2.)
 [www.]a-z.a-z   OR   #.#.#.#
 >    (((\w+\.)?\w+\.\w{2,})   OR   (\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))
--------
+so
 >    (((\w+\.)?\w+\.\w{2,})|(\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))
 
-
-
+***
 
 3.)
 /subdir(.jpg)   FOR   0 - many times
 >    \/\w+(\.\w+)?   FOR   * times
-------------
+so
 >   (\/\w+(\.\w+)?)*
-   
-   
-   
-   
+
+***
+
 4.)
 ?   OR   {
    ?something=somethingelse
@@ -47,13 +43,12 @@ http://   OR   ftp://
 >    (&\w+=\w*)*
 }   FOR   0 - 1 time
 >    (\?   OR   (\?\w+=\w*   AND   (&\w+=\w*)*))?
----------
+so
 >    (\?|\?\w+=\w*(&\w+=\w*)*)?
 
-
-
+***
 
 5.)
 #part   FOR   0 - 1 time
------------
+so
 >    (#\w*)?
