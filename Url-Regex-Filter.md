@@ -5,7 +5,7 @@ Whole REGEX
 > /^((http[s]?|ftp):\/\/)(((\w+\.)?\w+\.\w{2,})|(\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))(\/\w+(\.\w+)?)*(\?|\?\w+=\w*(&\w+=\w*)*)?(#\w*)?$/
    
    
-Example URL
+Example Valid URL
 >    http://www.test.com/dir/filename.jpg?var1=foo&var2=&var3=this2#foo
 
 ***
