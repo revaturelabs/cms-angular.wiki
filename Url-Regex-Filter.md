@@ -2,7 +2,7 @@ This page details the Url Regex used to filter Urls input during Content Creatio
 
 ------------------------------------------------
 Whole REGEX
-> ^((http[s]?|ftp):\/\/)(((\w+\.)?\w+\.\w{2,})|(\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))(\/\w+(\.\w+)?)*(\?|\?\w+=\w*(&\w+=\w*)*)?(#\w*)?$
+> /^((http[s]?|ftp):\/\/)(((\w+\.)?\w+\.\w{2,})|(\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))(\/\w+(\.\w+)?)*(\?|\?\w+=\w*(&\w+=\w*)*)?(#\w*)?$/
    
    
 Example URL
