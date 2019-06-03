@@ -1,6 +1,6 @@
 This page details the Url Regex used to filter Urls input during Content Creation.
 
-
+------------------------------------------------
 Whole REGEX
    ^((http[s]?|ftp):\/\/)(((\w+\.)?\w+\.\w{2,})|(\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))(\/\w+(\.\w+)?)*(\?|\?\w+=\w*(&\w+=\w*)*)?(#\w*)?$
    
@@ -15,25 +15,25 @@ Parts that Make Up the REGEX
 
 1.)
 http://   OR   ftp://
-   ((http[s]?|ftp):\/\/)
+>    ((http[s]?|ftp):\/\/)
 
 
 
 
 2.)
 [www.]a-z.a-z   OR   #.#.#.#
-   (((\w+\.)?\w+\.\w{2,})   OR   (\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))
+>    (((\w+\.)?\w+\.\w{2,})   OR   (\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))
 so
-   (((\w+\.)?\w+\.\w{2,})|(\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))
+>    (((\w+\.)?\w+\.\w{2,})|(\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))
 
 
 
 
 3.)
 /subdir(.jpg)   FOR   0 - many times
-   \/\w+(\.\w+)?   FOR   * times
+>    \/\w+(\.\w+)?   FOR   * times
 so
-  (\/\w+(\.\w+)?)*
+>   (\/\w+(\.\w+)?)*
    
    
    
@@ -41,16 +41,14 @@ so
 4.)
 ?   OR   {
    ?something=somethingelse
-   \?\w+=\w*
-
+>    \?\w+=\w*
       AND
-
    &something=somethingelse   FOR   0 - many times
-   (&\w+=\w*)*
+>    (&\w+=\w*)*
 }   FOR   0 - 1 time
-   (\?   OR   (\?\w+=\w*   AND   (&\w+=\w*)*))?
+>    (\?   OR   (\?\w+=\w*   AND   (&\w+=\w*)*))?
 so
-   (\?|\?\w+=\w*(&\w+=\w*)*)?
+>    (\?|\?\w+=\w*(&\w+=\w*)*)?
 
 
 
