@@ -13,7 +13,7 @@ Example Valid URL
 Parts that Make Up the REGEX
 
 1.)
-http://   OR   ftp://
+http://   OR   https://   OR   ftp://
 >    ((http[s]?|ftp):\/\/)
 
 ***
