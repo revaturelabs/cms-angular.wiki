@@ -52,3 +52,10 @@ so
 #pa-rt   FOR   0 - 1 time
 so
 >    (#[\w-]*)?
+
+***
+
+6.)
+/   FOR   0 - 1 time
+so
+\/?
