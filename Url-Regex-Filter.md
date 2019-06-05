@@ -14,7 +14,7 @@ Parts that Make Up the REGEX
 
 1.)
 http://   OR   https://   OR   ftp://
->    ((http[s]?|ftp):\/\/)
+>    (http[s]?|ftp):\/\/
 
 ***
 
