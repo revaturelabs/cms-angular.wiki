@@ -2,11 +2,11 @@ This page details the Url Regex used to filter Urls input during Content Creatio
 
 ------------------------------------------------
 Whole REGEX
-> /^((http[s]?|ftp):\/\/)(((\w+\.)?\w+\.\w{2,})|(\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))(\/\w+(\.\w+)?)*(\?|\?\w+=\w*(&\w+=\w*)*)?(#\w*)?$/
+> /^((http[s]?|ftp):\/\/)(((\w+\.)?\w+\.\w{2,})|(\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))(\/[\w-]+(\.\w+)?)*(\?|\?[\w-]+=[\w-]*(&[\w-]+=[\w-]*)*)?(#[\w-]*)?$/
    
    
 Example Valid URL
->    http://www.test.com/dir/filename.jpg?var1=foo&var2=&var3=this2#foo
+>    http://www.test.com/dir/file-name.jpg?var1=foo&var2=&var3=this2#foo
 
 ***
 
@@ -27,28 +27,28 @@ so
 ***
 
 3.)
-/subdir(.jpg)   FOR   0 - many times
->    \/\w+(\.\w+)?   FOR   * times
+/sub-dir(.jpg)   FOR   0 - many times
+>    \/[\w-]+(\.\w+)?   FOR   * times
 so
->   (\/\w+(\.\w+)?)*
+>   (\/[\w-]+(\.\w+)?)*
 
 ***
 
 4.)
 ?   OR   {
-   ?something=somethingelse
->    \?\w+=\w*
+   ?some-thing=something-else
+>    \?[\w-]+=[\w-]*
       AND
-   &something=somethingelse   FOR   0 - many times
->    (&\w+=\w*)*
+   &some-thing=something-else   FOR   0 - many times
+>    (&[\w-]+=[\w-]*)*
 }   FOR   0 - 1 time
->    (\?   OR   (\?\w+=\w*   AND   (&\w+=\w*)*))?
+>    (\?   OR   (\?[\w-]+=[\w-]*   AND   (&[\w-]+=[\w-]*)*))?
 so
->    (\?|\?\w+=\w*(&\w+=\w*)*)?
+>    (\?|\?[\w-]+=[\w-]*(&[\w-]+=[\w-]*)*)?
 
 ***
 
 5.)
-#part   FOR   0 - 1 time
+#pa-rt   FOR   0 - 1 time
 so
->    (#\w*)?
+>    (#[\w-]*)?
