@@ -1,0 +1,1 @@
+The Content Creator allows for individuals to links to and information about programming examples or documentation. Such content is associated with Modules, or subjects, that relate to it: "CSS", "HTML", "Java", etc.
