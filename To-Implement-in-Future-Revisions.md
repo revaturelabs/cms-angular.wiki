@@ -2,7 +2,8 @@
 #### Creation
 * Remove ability to add duplicate Content.
 
+***
 
 ## Module
-#### Module-Creation
+#### Creation
 * Remove ability to add duplicate Modules.
