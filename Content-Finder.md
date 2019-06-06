@@ -1,0 +1,1 @@
+The Content Finder page allows users to filter and display Content that is stored in the system. Filters can include any combination of: Title, URL, Modules/Subjects, Description, Format, or nothing at all (to list all Content).
