@@ -9,7 +9,7 @@ Whole REGEX
    
 Example Valid URL
 
->    http://www.test.com/dir/file-name.jpg?var1=foo&var2=&var3=this2#foo
+>    http://www.test.com/dir/file-name.jpg?var1=foo&var2=&var3=this2#foo/
 
 ***
 
