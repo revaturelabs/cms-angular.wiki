@@ -29,7 +29,7 @@ http://   OR   https://   OR   ftp://
 
 2.)
 
-[www.](valid_chars).(valid_chars)   OR   #.#.#.#
+[www.]\(valid_chars).(valid_chars)   OR   #.#.#.#
 
 >    `(((\w+\.)?\w+\.\w{2,})`   OR   `(\d{1,3}.\d{1,3}.\d{1,3}.\d{1,3}))`
 
