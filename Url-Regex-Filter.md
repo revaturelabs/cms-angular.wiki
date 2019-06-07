@@ -53,15 +53,15 @@ so
 
 4.)
 
-?   OR   {
+?   OR   \{
 
-   ?some-thing=something-else
+?some-thing=something-else
 
->    `\?[\w-._~:/?#[\]@!$&'()*+,;=]+=[\w-._~:/?#[\]@!$&'()*+,;=]*`
+>`\?[\w-._~:/?#[\]@!$&'()*+,;=]+=[\w-._~:/?#[\]@!$&'()*+,;=]*`
 
-      AND
+AND
 
-   &some-thing=something-else   FOR   0 - many times
+&some-thing=something-else   FOR   0 - many times
 
 >    `(&[\w-._~:/?#[\]@!$&'()*+,;=]+=[\w-._~:/?#[\]@!$&'()*+,;=]*)*`
 
