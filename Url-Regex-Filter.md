@@ -1,4 +1,4 @@
-This page details the Url Regex used to filter Urls input during Content Creation.
+This page details the Url Regex used to filter Urls input during Content Creation. Try the tool at https://www.regextester.com/20 for building and understanding regex.
 
 Note: The following characters are allowed in a URL in addition to alphanumerics
 
