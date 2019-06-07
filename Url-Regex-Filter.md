@@ -2,7 +2,8 @@ This page details the Url Regex used to filter Urls input during Content Creatio
 
 Note: The following characters are allowed in a URL in addition to alphanumerics
 
-<-._~:/?#[]@!$&'()*+,;=>
+`-._~:/?#[]@!$&'()*+,;=`
+
 ------------------------------------------------
 
 Whole REGEX
