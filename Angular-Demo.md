@@ -17,3 +17,11 @@
    * Without selecting a format, the user cannot successfully submit the content. 
 
 ## Content-Finder
+1. User can search for all contents by just clicking on the on the "Find Content" button, and leaving 
+   the radio button select at "All". 
+
+2. User can all search for contents by just typing a partial word of the title in the Title-Input-Box 
+   to find Content-Titles with the specific word typed.  
+
+3.  User can search either by selecting the code or document radio button, or by just selecting "All"        
+    if not sure. 
