@@ -6,17 +6,23 @@ The Content Management System: Force, or CMSForce, is a system that allows users
 
 The project is designed with scalability and modularity in mind. Features are broken up into multiple discrete Angular units: Endpoint & URI Constants, Local Persisted Data Storage, Web Service Communication, and Pages & Navigation.
 
+
+
 ### Endpoint & URI Constants
 
 #### Endpoints Service
 
 A service that provides Base URL of Web Service in addition to URI mappings for sending REST requests.
 
+
+
 ### Local Persisted Data Storage
 
 #### Module Store
 
 A service that provides ability to retrieve all Modules from database while simultaneously retrieving, sorting, and storing data about each Module. This allows components to quickly retrieve whatever Module or Module metadata they need without sending further requests, e.g. Module names.
+
+
 
 ### Web Service Communication
 
@@ -27,6 +33,8 @@ A service that \<Brief Description\>
 #### Content Fetcher
 
 A service that \<Brief Description\>
+
+
 
 ### Pages & Navigation
 
