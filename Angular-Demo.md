@@ -23,5 +23,7 @@
 2. User can all search for contents by just typing a partial word of the title in the Title-Input-Box 
    to find Content-Titles with the specific word typed.  
 
-3.  User can search either by selecting the code or document radio button, or by just selecting "All"        
-    if not sure. 
+3. User can search either by selecting the "Code" or "Document" radio button, or by just selecting 
+   "All" radio button if not sure of the format.
+
+4. User has further flexibility for further filters by selecting tags in the relevant subjects field. 
