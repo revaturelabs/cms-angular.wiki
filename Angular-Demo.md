@@ -26,4 +26,17 @@
 3. User can search either by selecting the "Code" or "Document" radio button, or by just selecting 
    "All" radio button if not sure of the format.
 
-4. User has further flexibility for further filters by selecting tags in the relevant subjects field. 
+4. User has more flexibilities for further filtering, by selecting tags in the relevant subjects 
+   field. 
+
+## Module-Creator
+1. User can create a new module by typing in a module name.  If module already exists, the user will 
+   be prompted with an alert message that says, "Failed to create subject. Subject may already exist."
+
+## Module-Index
+1. User also has the ability to search all modules and their corresponding subjects within it.  
+   What is also great, is that the modules are lazy loaded; which means, content is not given unless 
+   the modules are clicked on. 
+
+## Module-Index
+1. CMS-Force is also responsive so the user can view and create content on any device. 
