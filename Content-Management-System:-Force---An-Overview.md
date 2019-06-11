@@ -22,30 +22,30 @@ A service that provides ability to retrieve all Modules from database while simu
 
 #### Module Fetcher
 
-A service that \<Brief Description>\>
+A service that \<Brief Description\>
 
 #### Content Fetcher
 
-A service that \<Brief Description>\>
+A service that \<Brief Description\>
 
 ### Pages & Navigation
 
 #### Content Creator
 
-A component that \<Brief Description>\>
+A component that \<Brief Description\>
 
 #### Content Finder
 
-A component that \<Brief Description>\>
+A component that \<Brief Description\>
 
 #### Module Creator
 
-A component that \<Brief Description>\>
+A component that \<Brief Description\>
 
 #### Module Index
 
-A component that \<Brief Description>\>
+A component that \<Brief Description\>
 
 #### Navigation Bar
 
-A component that \<Brief Description>\>
+A component that \<Brief Description\>
