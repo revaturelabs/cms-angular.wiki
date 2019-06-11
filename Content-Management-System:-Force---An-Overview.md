@@ -8,52 +8,52 @@ The project is designed with scalability and modularity in mind. Features are br
 
 
 
-*### Endpoint & URI Constants
+### Endpoint & URI Constants
 
-+#### Endpoints Service
+- #### Endpoints Service
 
--A service that provides Base URL of Web Service in addition to URI mappings for sending REST requests.
+        A service that provides Base URL of Web Service in addition to URI mappings for sending REST requests.
 
 
 
 ### Local Persisted Data Storage
 
-#### Module Store
+- #### Module Store
 
-A service that provides ability to retrieve all Modules from database while simultaneously retrieving, sorting, and storing data about each Module. This allows components to quickly retrieve whatever Module or Module metadata they need without sending further requests, e.g. Module names.
+        A service that provides ability to retrieve all Modules from database while simultaneously retrieving, sorting, and storing data about each Module. This allows components to quickly retrieve whatever Module or Module metadata they need without sending further requests, e.g. Module names.
 
 
 
 ### Web Service Communication
 
-#### Module Fetcher
+- #### Module Fetcher
 
-A service that \<Brief Description\>
+        A service that \<Brief Description\>
 
-#### Content Fetcher
+- #### Content Fetcher
 
-A service that \<Brief Description\>
+        A service that \<Brief Description\>
 
 
 
 ### Pages & Navigation
 
-#### Content Creator
+- #### Content Creator
 
-A component that \<Brief Description\>
+        A component that \<Brief Description\>
 
-#### Content Finder
+- #### Content Finder
 
-A component that \<Brief Description\>
+        A component that \<Brief Description\>
 
-#### Module Creator
+- #### Module Creator
 
-A component that \<Brief Description\>
+        A component that \<Brief Description\>
 
-#### Module Index
+- #### Module Index
 
-A component that \<Brief Description\>
+        A component that \<Brief Description\>
 
-#### Navigation Bar
+- #### Navigation Bar
 
-A component that \<Brief Description\>
+        A component that \<Brief Description\>
