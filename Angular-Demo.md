@@ -8,9 +8,12 @@
    all input fields!"
 
 3. User is then prompted to select all relevant subjects to the "Titles" 
+   * User must select a tag that relates to the title, and are welcome to select more than one.
 
 4. User then adds a small description inside the Description-Input-Box.
+   * Just like the other input fields, user must insert a description about the title.  
 
-5. User then select the content format 
+5. User then selects the format for their content-creator.
+   * Without selecting a format, the user cannot successfully submit the content. 
 
 ## Content-Finder
