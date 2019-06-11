@@ -8,11 +8,11 @@ The project is designed with scalability and modularity in mind. Features are br
 
 
 
-### Endpoint & URI Constants
+*### Endpoint & URI Constants
 
-#### Endpoints Service
++#### Endpoints Service
 
-A service that provides Base URL of Web Service in addition to URI mappings for sending REST requests.
+-A service that provides Base URL of Web Service in addition to URI mappings for sending REST requests.
 
 
 
