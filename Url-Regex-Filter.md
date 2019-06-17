@@ -23,6 +23,14 @@ Example Valid URL
 
 Parts that Make Up the REGEX
 
+0.)
+
+Beginning of regex
+
+>    /^
+
+***
+
 1.)
 
 http://   OR   https://   OR   ftp://
@@ -96,3 +104,11 @@ so
 so
 
 `\/?`
+
+***
+
+End.)
+
+End of regex
+
+>    $/
