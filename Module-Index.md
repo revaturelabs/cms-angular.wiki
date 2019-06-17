@@ -1,1 +1,1 @@
-The Module Index lists as Modules and, upon clicking a Module, displays all related Content.
+The Module Index lists all Modules and, upon clicking a Module, displays all related Content.
