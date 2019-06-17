@@ -1,6 +1,6 @@
 This page details the Url Regex used to filter Urls input during Content Creation. Try the tool at https://www.regextester.com/20 for building and understanding regex.
 
-Note: The following characters are allowed in a URL in addition to alphanumerics
+Note: The following characters are allowed in a URL in addition to alphanumerics, and will be referred to as CHARS. While these are allowed, some can only exist as escaped and only in specific contexts/location, however this regex does not enforce these restraints. Future revisions may implement them.
 
 `-._~:/?#[]@!$&'()*+,;=`
 
