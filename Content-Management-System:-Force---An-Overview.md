@@ -28,11 +28,11 @@ The project is designed with scalability and modularity in mind. Features are br
 
 - #### Module Fetcher
 
-        A service that \<Brief Description\>
+        A service that provides the ability to create or retrieve modules from backend web service.
 
 - #### Content Fetcher
 
-        A service that \<Brief Description\>
+        A service that provides the ability to create or retrieve content from backend web service.
 
 
 
@@ -40,20 +40,20 @@ The project is designed with scalability and modularity in mind. Features are br
 
 - #### Content Creator
 
-        A component that \<Brief Description\>
+        A component that allows users to create new content using multiple inputs.
 
 - #### Content Finder
 
-        A component that \<Brief Description\>
+        A component that allows users to retrieve a list of content filtered by user inputs.
 
 - #### Module Creator
 
-        A component that \<Brief Description\>
+        A component that allows users to send new subjects to the backend web service.
 
 - #### Module Index
 
-        A component that \<Brief Description\>
+        A component that provides an expandable list of all modules and their content.
 
 - #### Navigation Bar
 
-        A component that \<Brief Description\>
+        A component that allows user to quickly navigate to any component.
