@@ -10,3 +10,9 @@
 ## Module
 #### Deletion
 * Add ability to delete Modules.
+
+***
+
+## Module Index
+#### Optimization
+* Have content of multiple subjects load only once, rather than once per subject expanded. 
