@@ -3,9 +3,6 @@
 * Remove ability to add duplicate Content.
 * Add additional formats to choose from.
 
-#### Deletion
-* Add ability to remove Content.
-
 ***
 
 ## Module
