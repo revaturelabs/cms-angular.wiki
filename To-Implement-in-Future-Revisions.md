@@ -10,7 +10,7 @@
 
 ## Module
 #### Deletion
-* Add ability to delete Modules.
+* Add ability to delete Modules. - DONE
 
 ***
 
